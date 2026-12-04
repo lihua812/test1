@@ -1,0 +1,6 @@
+sample_frame_id=340
+sample_time_s=2.83339
+sample_plate=plus
+handoff_to_plate=middle
+handoff_frame_id=345
+segment_id=0

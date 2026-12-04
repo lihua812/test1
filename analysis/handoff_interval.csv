@@ -1,0 +1,7 @@
+frame_id,time_s,state_status,segment_id,primary_plate_id,participating_plate_ids,theta_rad,omega_rad_s
+340,2.833387,valid,0,plus,plus,-5.20184343,-5.02174760
+341,2.841720,association_uncertain,,,,,
+342,2.850054,association_uncertain,,,,,
+343,2.858387,association_uncertain,,,,,
+344,2.866721,association_uncertain,,,,,
+345,2.875054,valid,0,middle,middle,-5.61932269,-5.42707591
