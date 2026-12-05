@@ -1,7 +1,0 @@
-mapping_choice=1
-mapping_fixed=1
-rmse_plus=0.30523752
-count_plus=155
-rmse_minus=0.39195566
-count_minus=155
-selection_rule=choose lower RMSE only if it is <= 0.9 of the other mapping
