@@ -1,5 +1,0 @@
-Normal valid states: 1934/4210 (0.459382)
-Masked rows: 60; expected interval [1200, 1260); observations inside interval: 0
-Handoff: frame 340 plus -> frame 345 middle; dt=0.041667s; segment=0
-Baseline first valid after mask: frame 1260, segment 0
-Masked first valid after mask: frame 1261, segment 1; recovery delay=0.008333s; same segment across mask=False
