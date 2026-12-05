@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="360" viewBox="0 0 1100 360">
+<rect width="100%" height="100%" fill="white"/>
+<text x="85" y="26" font-family="Arial" font-size="20">Estimated angular speed</text>
+<rect x="85" y="50" width="987" height="258" fill="#fafafa" stroke="#333"/>
+<line x1="85" y1="50.0" x2="1072" y2="50.0" stroke="#ddd"/>
+<text x="77" y="54.0" text-anchor="end" font-family="Arial" font-size="12">-2.30</text>
+<line x1="85" y1="114.5" x2="1072" y2="114.5" stroke="#ddd"/>
+<text x="77" y="118.5" text-anchor="end" font-family="Arial" font-size="12">-2.35</text>
+<line x1="85" y1="179.0" x2="1072" y2="179.0" stroke="#ddd"/>
+<text x="77" y="183.0" text-anchor="end" font-family="Arial" font-size="12">-2.40</text>
+<line x1="85" y1="243.5" x2="1072" y2="243.5" stroke="#ddd"/>
+<text x="77" y="247.5" text-anchor="end" font-family="Arial" font-size="12">-2.46</text>
+<line x1="85" y1="308.0" x2="1072" y2="308.0" stroke="#ddd"/>
+<text x="77" y="312.0" text-anchor="end" font-family="Arial" font-size="12">-2.51</text>
+<text x="85.0" y="337" text-anchor="middle" font-family="Arial" font-size="12">16.32</text>
+<text x="282.4" y="337" text-anchor="middle" font-family="Arial" font-size="12">16.44</text>
+<text x="479.8" y="337" text-anchor="middle" font-family="Arial" font-size="12">16.56</text>
+<text x="677.2" y="337" text-anchor="middle" font-family="Arial" font-size="12">16.68</text>
+<text x="874.6" y="337" text-anchor="middle" font-family="Arial" font-size="12">16.80</text>
+<text x="1072.0" y="337" text-anchor="middle" font-family="Arial" font-size="12">16.92</text>
+<line x1="359.2" y1="50" x2="359.2" y2="308" stroke="#999" stroke-dasharray="5 4"/>
+<text x="362.2" y="65" font-family="Arial" font-size="11">middle</text>
+<line x1="797.8" y1="50" x2="797.8" y2="308" stroke="#999" stroke-dasharray="5 4"/>
+<text x="800.8" y="65" font-family="Arial" font-size="11">minus</text>
+<path d="M98.71,264.57 L112.42,260.76 L126.13,257.56 L139.83,253.22 L153.54,252.17 L167.25,251.31 L180.96,250.02 L194.67,248.86 L208.37,251.39 L222.08,253.44 L235.79,254.14 L249.50,257.17 L263.21,260.32 L276.92,264.00 L290.62,264.87 L304.33,268.95 L318.04,273.13 L331.75,277.64 L345.46,282.12 L359.17,283.98 M797.83,279.43 L811.54,272.88 L825.25,261.21 L838.96,247.59 L852.67,231.73 L866.38,214.70 L880.08,198.32 L893.79,176.62 L907.50,146.51 L921.21,119.21 L934.92,108.15 L948.63,87.30 L962.33,88.91 L976.04,79.26 L989.75,76.04 L1003.46,74.02 L1017.17,76.82 L1030.87,76.27 L1044.58,77.42 L1058.29,83.22" fill="none" stroke="#dc2626" stroke-width="2"/>
+<line x1="85" y1="353" x2="109" y2="353" stroke="#dc2626" stroke-width="3"/>
+<text x="115" y="357" font-family="Arial" font-size="12">omega</text>
+<text x="1000" y="337" font-family="Arial" font-size="12">time (s)</text>
+<text x="10" y="35" font-family="Arial" font-size="12">omega (rad/s)</text>
+</svg>

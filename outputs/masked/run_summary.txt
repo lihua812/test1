@@ -1,0 +1,9 @@
+decoded_frames=4210
+valid_frames=2185
+valid_ratio=0.519002375
+fps=119.997728
+masked_frames=60
+first_valid_frame=982
+mapping_choice=1
+RMSE_plus_m=0.110993117 observations=648 median_m=0.0870470227
+RMSE_minus_m=0.128015735 observations=648 median_m=0.0767454309

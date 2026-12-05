@@ -1,0 +1,5 @@
+Q=0.001 R=0.05; initialized from first observation
+mae_0_99_raw=0.0134979523 filtered=0.0083940527
+mae_300_399_raw=0.0134979523 filtered=0.007671927
+outlier_150_raw=0.4 filtered=0.0627127943
+step_delay_s=0.14
