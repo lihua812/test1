@@ -1,8 +1,0 @@
-Algorithm: trailing median of up to 5 observations, then time-aware EMA. tau=0.06000000 s. First output is the first observation; missing samples do not update the filter.
-Stable MAE raw n=0..99: 0.01349795 m
-Stable MAE filtered n=0..99: 0.00833750 m
-Stable MAE raw n=300..399: 0.01349795 m
-Stable MAE filtered n=300..399: 0.00815754 m
-Outlier error raw n=150: 0.40000000 m
-Outlier error filtered n=150: 0.01191872 m
-Step response delay: 0.14000000 s (first qualifying n=214)
